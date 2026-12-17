@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reCAPTCHA game that isn't meant to exist, created by Castle user @AmazedTrafficCone0101"> 
     <meta name="robots" content="index, follow">
+    <script src="https://www.google.com/recaptcha/enterprise.js"></script>
   </head>
   <body>
     <p>The ultimate captcha game</p>
@@ -13,7 +14,7 @@
       <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
       <button type="submit">Submit</button>
     </form>
-<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     <script>const form = document.getElementById('repeatingForm'); const input = document.getElementById('itemInput'); form.addEventListener('submit', (event) => event.preventDefault(); const formData = new FormData(form); console.log('Submitted:', formData.get('item')); form.reset(); input.focus(); });</script>
   </body>
 </html>
